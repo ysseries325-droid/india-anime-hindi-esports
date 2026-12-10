@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INDIA ANIME HINDI ESPORTS</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#090914;color:white;font-family:Arial,sans-serif}
+header{padding:18px 5%;background:#111126;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:19px;font-weight:bold;color:#ff315b}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{text-align:center;padding:75px 15px;background:linear-gradient(135deg,#21104c,#101027,#48102c)}
+.hero h1{font-size:35px;margin-bottom:15px}
+.hero h1 span{color:#ff315b}
+.hero p{color:#ccc;margin-bottom:25px}
+.btn{background:#ff315b;color:white;padding:13px 22px;border:0;border-radius:8px;text-decoration:none;cursor:pointer;font-weight:bold}
+section{padding:40px 5%}
+h2{margin-bottom:22px;color:#ff426b}
+.games,.tournaments{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
+.card{background:#17172c;padding:22px 12px;border:1px solid #343450;border-radius:12px;text-align:center}
+.card h3{margin:12px 0}
+.card p{color:#aaa;font-size:13px;margin-bottom:12px}
+.emoji{font-size:35px}
+.tag{color:#ff5278;font-size:12px}
+footer{text-align:center;padding:25px;background:#111126;color:#aaa}
+button:hover,.btn:hover{opacity:.8}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🔥 INDIA ANIME HINDI</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#games">Games</a>
+<a href="#tournaments">Tournaments</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>INDIA ANIME <span>HINDI</span></h1>
+<h2>ESPORTS ARENA</h2>
+<p>Play Together. Compete Together. Become Champion.</p>
+<a href="#tournaments" class="btn">Explore Tournaments</a>
+</div>
+
+<section id="games">
+<h2>🎮 Select Your Game</h2>
+<div class="games">
+<div class="card"><div class="emoji">🔥</div><h3>Free Fire</h3><p>Battle Royale</p></div>
+<div class="card"><div class="emoji">🎯</div><h3>BGMI</h3><p>Battle Royale</p></div>
+<div class="card"><div class="emoji">⛏️</div><h3>Minecraft</h3><p>Survival & Multiplayer</p></div>
+<div class="card"><div class="emoji">⚔️</div><h3>ScarFall 2.0</h3><p>Battle Arena</p></div>
+</div>
+</section>
+
+<section id="tournaments">
+<h2>🏆 Upcoming Tournaments</h2>
+<div class="tournaments">
+<div class="card">
+<div class="emoji">🏆</div>
+<h3>Free Fire Tournament</h3>
+<p class="tag">Registration Open</p>
+<p>Mode: Squad</p>
+<p>Entry: Details Coming Soon</p>
+<button class="btn" onclick="register('Free Fire')">Register</button>
+</div>
+<div class="card">
+<div class="emoji">🎯</div>
+<h3>BGMI Tournament</h3>
+<p class="tag">Coming Soon</p>
+<p>Mode: Squad</p>
+<p>Entry: Details Coming Soon</p>
+<button class="btn" onclick="register('BGMI')">Register</button>
+</div>
+<div class="card">
+<div class="emoji">⛏️</div>
+<h3>Minecraft Event</h3>
+<p class="tag">Coming Soon</p>
+<p>Mode: Multiplayer</p>
+<p>Entry: Details Coming Soon</p>
+<button class="btn" onclick="register('Minecraft')">Register</button>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2>👑 About Us</h2>
+<div class="card">
+<h3>INDIA ANIME HINDI ESPORTS</h3>
+<p>Welcome to our gaming community. Join tournaments, meet players and compete for glory!</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 INDIA ANIME HINDI ESPORTS</p>
+<p>Gaming Community | All Rights Reserved</p>
+</footer>
+
+<script>
+function register(game){
+alert("Welcome to INDIA ANIME HINDI ESPORTS! "+game+" registration details will be announced soon.");
+}
+</script>
+</body>
+</html>
